@@ -1,0 +1,6 @@
+{
+  "name": "Sorella Kenya",
+  "description": "A modern, minimalist East African fashion boutique app featuring editorial lookbooks, seasonal collections, local shopping bag persistence, and Nairobi atelier info.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
