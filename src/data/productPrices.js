@@ -22,26 +22,26 @@ export const STANDARD_DELIVERY_FEE_LABEL = 'It depends with your location';
 
 export const PRODUCT_PRICES = {
   // Sunglasses Collection (public/images/product/sunglasses/)
-  sun_01: null, // Ivory Rectangular Sunglasses
-  sun_02: null, // Black & Silver Browline Frames
-  sun_03: null, // Black Gold-Bar Cat-Eye Frames
-  sun_04: null, // Sharp Slim Black Cat-Eye Sunglasses
-  sun_05: null, // Black Wraparound Y2K Sunglasses
-  sun_06: null, // Gold-Trim Rimless Rectangular Sunglasses
-  sun_07: null, // Oversized Square Two-Tone Sunglasses
-  sun_08: null, // Narrow Black Rectangular Sunglasses
-  sun_09: null, // Flat-Top Black Shield Sunglasses
-  sun_10: null, // Amber-Lens Geometric Square Sunglasses
-  sun_11: null, // Chunky Black Square Clear Frames
-  sun_12: null, // Everyday Black Rectangular Clear Frames
-  sun_13: null, // Star-Accent Smoke Shield Sunglasses
-  sun_14: null, // Textured Black Slim Cat-Eye Frames
-  sun_15: null, // Deep Burgundy Oval Clear Frames
-  sun_16: null, // Metallic Silver Wraparound Sunglasses
-  sun_17: null, // Scarlet Red Oval Clear Frames
-  sun_18: null, // Red Gold-Bar Cat-Eye Frames
-  sun_19: null, // Clear Star-Accent Shield Sunglasses
-  sun_20: null, // Black & Yellow Aviator Sunglasses
+  sun_01: 500, // Ivory Rectangular Sunglasses
+  sun_02: 499, // Black & Silver Browline Frames
+  sun_03: 399, // Black Gold-Bar Cat-Eye Frames
+  sun_04: 499, // Sharp Slim Black Cat-Eye Sunglasses
+  sun_05: 499, // Black Wraparound Y2K Sunglasses
+  sun_06: 599, // Gold-Trim Rimless Rectangular Sunglasses
+  sun_07: 450, // Oversized Square Two-Tone Sunglasses
+  sun_08: 450, // Narrow Black Rectangular Sunglasses
+  sun_09: 450, // Flat-Top Black Shield Sunglasses
+  sun_10: 499, // Amber-Lens Geometric Square Sunglasses
+  sun_11: 450, // Chunky Black Square Clear Frames
+  sun_12: 450, // Everyday Black Rectangular Clear Frames
+  sun_13: 450, // Star-Accent Smoke Shield Sunglasses
+  sun_14: 450, // Textured Black Slim Cat-Eye Frames
+  sun_15: 450, // Deep Burgundy Oval Clear Frames
+  sun_16: 450, // Metallic Silver Wraparound Sunglasses
+  sun_17: 450, // Scarlet Red Oval Clear Frames
+  sun_18: 499, // Red Gold-Bar Cat-Eye Frames
+  sun_19: 499, // Clear Star-Accent Shield Sunglasses
+  sun_20: 450, // Black & Yellow Aviator Sunglasses
 };
 
 /** Returns the configured KSh price for a product ID, or `null` if not yet priced. */

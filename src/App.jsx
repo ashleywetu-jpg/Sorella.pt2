@@ -100,12 +100,6 @@ export default function App() {
     setToast('Cart cleared.');
   };
 
-  const handleCompleteOrder = (orderRecord) => {
-    storage.saveOrder(orderRecord);
-    setCart([]);
-    setToast(`Order ${orderRecord.id} saved locally.`);
-  };
-
   const handleToggleWishlist = (product) => {
     setWishlist((prev) => {
       const exists = prev.includes(product.id);
@@ -190,7 +184,6 @@ export default function App() {
         onRemoveItem={handleRemoveItem}
         onClearCart={handleClearCart}
         onExploreShop={() => openShop('All', '')}
-        onCompleteOrder={handleCompleteOrder}
       />
 
       {toast && (

@@ -5,7 +5,7 @@ export const STORE_INFO = {
   tagline: 'Nairobi Boutique',
   email: 'hello@sorellakenya.com',
   phoneDisplay: '+254 700 412 890',
-  whatsappNumber: '254700412890', // International format without '+'
+  whatsappNumber: '254785218491', // International format without '+'
   address: '14 Riverside Drive, Courtyard Suite 3, Westlands, Nairobi, Kenya',
   hours: 'Tue – Sat · 10:00 AM – 6:30 PM · Sunday by appointment',
 };
